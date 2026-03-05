@@ -1,0 +1,14 @@
+aiogram
+python-dotenv
+aiohttp
+aiofiles
+magic-filter
+pydantic
+python-docx
+SpeechRecognition
+pydub
+gTTS
+cachetools
+paramiko
+qrcode[pil]
+pillow
